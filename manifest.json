@@ -1,0 +1,17 @@
+{
+  "name": "Roomify — Interior Design Studio",
+  "short_name": "Roomify",
+  "description": "Plan realistic rooms in 2D and 3D, browse furniture, test paint palettes and materials, and track project budgets.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F7F5F0",
+  "theme_color": "#2A493D",
+  "icons": [
+    {
+      "src": "assets/hero-living.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    }
+  ]
+}

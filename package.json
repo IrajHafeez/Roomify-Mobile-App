@@ -1,0 +1,15 @@
+{
+  "name": "roomify-mobile-app",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Roomify Mobile App built with React 18 — 12-screen interior design, furniture catalog, 2D/3D planner, palettes, materials, and budget estimator.",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve ."
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.128.0"
+  }
+}
